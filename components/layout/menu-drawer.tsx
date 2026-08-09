@@ -52,6 +52,13 @@ export function MenuDrawer({ isOpen, onClose }: MenuDrawerProps) {
             HOME
           </Link>
           <Link
+            href="/destinations"
+            onClick={onClose}
+            className="font-headline-lg text-headline-lg italic text-savannah-cream hover:text-sunset-ember transition-colors duration-300"
+          >
+            DESTINATIONS
+          </Link>
+          <Link
             href="/experiences"
             onClick={onClose}
             className="font-headline-lg text-headline-lg italic text-savannah-cream hover:text-sunset-ember transition-colors duration-300"
@@ -59,11 +66,11 @@ export function MenuDrawer({ isOpen, onClose }: MenuDrawerProps) {
             EXPERIENCES
           </Link>
           <Link
-            href="/journal"
+            href="/stories"
             onClick={onClose}
             className="font-headline-lg text-headline-lg italic text-savannah-cream hover:text-sunset-ember transition-colors duration-300"
           >
-            JOURNAL
+            STORIES
           </Link>
           <Link
             href="/philosophy"

@@ -103,7 +103,7 @@ export function InquiryModal({ isOpen, onClose }: InquiryModalProps) {
               </button>
             </div>
             <div className="text-center">
-              <button onClick={handleNext} className="font-nav-link text-nav-link uppercase text-secondary hover:text-sunset-ember underline decoration-1 underline-offset-4">I'm not sure yet — I'd like recommendations</button>
+              <button onClick={handleNext} className="font-nav-link text-nav-link uppercase text-secondary hover:text-sunset-ember underline decoration-1 underline-offset-4">I&apos;m not sure yet &mdash; I&apos;d like recommendations</button>
             </div>
           </div>
         )}
@@ -171,11 +171,11 @@ export function InquiryModal({ isOpen, onClose }: InquiryModalProps) {
               <div className="pt-6 flex flex-col gap-4">
                 <label className="flex items-center gap-4 cursor-pointer">
                   <input type="checkbox" className="w-5 h-5 accent-sunset-ember" defaultChecked />
-                  <span className="font-body-md text-body-md text-secondary">I'd like to receive monthly stories and wildlife dispatches.</span>
+                  <span className="font-body-md text-body-md text-secondary">I&apos;d like to receive monthly stories and wildlife dispatches.</span>
                 </label>
                 <label className="flex items-center gap-4 cursor-pointer">
                   <input type="checkbox" className="w-5 h-5 accent-sunset-ember" />
-                  <span className="font-body-md text-body-md text-secondary">I'd prefer to be contacted by WhatsApp.</span>
+                  <span className="font-body-md text-body-md text-secondary">I&apos;d prefer to be contacted by WhatsApp.</span>
                 </label>
               </div>
             </div>

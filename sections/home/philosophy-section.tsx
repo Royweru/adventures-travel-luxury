@@ -7,7 +7,7 @@ export function PhilosophySection() {
       {/* Left Column: Content (45%) */}
       <div className="w-full md:w-[45%] pl-margin-edge pr-gutter flex flex-col justify-center space-y-stack-md py-stack-lg md:py-0">
         <blockquote className="font-quote-italic text-quote-italic text-ink-editorial">
-          "We don't sell safaris. We craft transformations."
+          &quot;We don&apos;t sell safaris. We craft transformations.&quot;
         </blockquote>
         <p className="font-body-lg text-body-lg text-secondary max-w-lg">
           Every journey we curate is a bespoke narrative, woven into the raw tapestry of the wild. We believe in silence over schedules, immersion over itineraries, and the profound realization that nature is the ultimate luxury.

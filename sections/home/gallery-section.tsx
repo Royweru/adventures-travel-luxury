@@ -60,7 +60,7 @@ export function GallerySection() {
             WHERE THE WILD THINGS ARE
           </h2>
           <p className="font-body-lg text-body-lg text-on-surface-variant">
-            Kenya's most extraordinary landscapes, curated for you
+            Kenya&apos;s most extraordinary landscapes, curated for you
           </p>
         </div>
         {/* Navigation Controls */}
